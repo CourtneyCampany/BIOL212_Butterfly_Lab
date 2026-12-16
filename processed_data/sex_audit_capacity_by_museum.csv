@@ -1,0 +1,17 @@
+"scenario","institutionCode","male","female","balanced_sets"
+"agreement_only","DMNS",0,0,0
+"agreement_only","FMNH",0,0,0
+"agreement_only","MCZ",16,8,8
+"agreement_only","NHMUK",0,0,0
+"agreement_only","SDNHM",18,14,14
+"agreement_only","UAM",0,1,0
+"agreement_only","UCSB",0,0,0
+"agreement_only","YPM",2,3,2
+"agreement_plus_missing","DMNS",2,1,1
+"agreement_plus_missing","FMNH",0,0,0
+"agreement_plus_missing","MCZ",125,107,107
+"agreement_plus_missing","NHMUK",270,313,270
+"agreement_plus_missing","SDNHM",86,68,68
+"agreement_plus_missing","UAM",0,1,0
+"agreement_plus_missing","UCSB",19,9,9
+"agreement_plus_missing","YPM",93,80,80

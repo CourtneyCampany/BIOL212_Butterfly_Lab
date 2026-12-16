@@ -1,0 +1,16 @@
+# RStudio and R session files
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+# Downloaded specimen images and contact sheets
+/specimen_images/
+
+# Cached GBIF API responses
+/processed_data/gbif_metadata_cache/
+
+# Temporary and system files
+.DS_Store
+Thumbs.db
+~$*

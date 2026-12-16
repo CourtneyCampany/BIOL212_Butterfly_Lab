@@ -1,0 +1,13 @@
+"scenario","museum","male","female","balanced_sets"
+"preview_pass","MCZ",25,27,25
+"preview_pass","NHMUK",194,192,192
+"preview_pass","SDNHM",25,31,25
+"preview_pass","YPM",29,34,29
+"preview_pass_local_png_ok","MCZ",25,27,25
+"preview_pass_local_png_ok","NHMUK",194,192,192
+"preview_pass_local_png_ok","SDNHM",25,31,25
+"preview_pass_local_png_ok","YPM",29,34,29
+"including_full_resolution_review","MCZ",48,48,48
+"including_full_resolution_review","NHMUK",229,222,222
+"including_full_resolution_review","SDNHM",43,41,41
+"including_full_resolution_review","YPM",53,42,42

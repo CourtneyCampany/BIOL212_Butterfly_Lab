@@ -1,0 +1,9 @@
+"step","remaining","removed","male","female"
+"Initial workbook",2029,0,625,607
+"Retain Pieris rapae",2029,0,625,607
+"Require recorded male or female sex",1232,797,625,607
+"Require preserved specimen",1232,0,625,607
+"Require still-image record",1232,0,625,607
+"Require individualCount = 1 (missing counts held out for review)",1181,51,597,584
+"Require valid GBIF identifier",1181,0,597,584
+"Hold potential duplicate GBIF or museum/catalog records for review",1181,0,597,584
